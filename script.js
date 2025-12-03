@@ -10,7 +10,6 @@ document.addEventListener('DOMContentLoaded', function() {
     
     menuToggle.addEventListener('click', function() {
         nav.classList.toggle('active');
-        menuToggle.classList.toggle('active');
     });
     
     const navLinks = document.querySelectorAll('.nav_link');
